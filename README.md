@@ -121,7 +121,16 @@ Diagramas em **SVG** ficam nítidos em qualquer zoom; para prints use PNG/WebP c
 
 ---
 
-## 6. Design System
+## 6. Histórico e decisões
+
+- [`CHANGELOG.md`](CHANGELOG.md): versões do site (SemVer adaptado: MAIOR = quebra o esquema,
+  MENOR = conteúdo ou funcionalidade nova, CORREÇÃO = ajustes).
+- [`docs/adr/`](docs/adr/README.md): Registros de Decisão de Arquitetura (por que JSON estático,
+  padrão de anonimização de imagens, Modo de Edição, segurança etc.).
+
+---
+
+## 7. Design System
 
 Cores, tipografia, componentes e regras de uso estão documentados no Design System
 "Portfólio Jefferson Mazur — Design System". `assets/css/components.css` é o mesmo arquivo publicado
