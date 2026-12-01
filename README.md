@@ -125,6 +125,8 @@ Diagramas em **SVG** ficam nítidos em qualquer zoom; para prints use PNG/WebP c
 
 - [`CHANGELOG.md`](CHANGELOG.md): versões do site (SemVer adaptado: MAIOR = quebra o esquema,
   MENOR = conteúdo ou funcionalidade nova, CORREÇÃO = ajustes).
+- [`docs/GUIA-ATUALIZACAO.md`](docs/GUIA-ATUALIZACAO.md): nomenclatura de imagens, regras de
+  anonimização (NDA), versionamento e padrão de mensagens de commit.
 - [`docs/adr/`](docs/adr/README.md): Registros de Decisão de Arquitetura (por que JSON estático,
   padrão de anonimização de imagens, Modo de Edição, segurança etc.).
 
