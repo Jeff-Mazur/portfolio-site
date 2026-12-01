@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Curvas de treino e validação (ilustrativo)">
+<defs>
+  <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1e293b"/></pattern>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker>
+  <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#60a5fa"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#0b1120"/>
+<rect width="1600" height="1000" fill="url(#dots)"/>
+<text x="64" y="92" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#60a5fa" text-anchor="start" letter-spacing="3">P&amp;D · UTFPR</text><text x="64" y="140" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#f8fafc" text-anchor="start" >Curvas de treino e validação</text>
+<rect x="64" y="190" width="1472" height="720" rx="14" fill="#131c31" stroke="#334155" stroke-width="2"/>
+<path d="M140 320 H1460" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M140 450 H1460" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M140 580 H1460" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M140 710 H1460" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M140 840 H1460" stroke="#1e293b" stroke-width="1.5"/>
+<path d="M140 250 V840 H1460" stroke="#334155" stroke-width="2" fill="none"/>
+<polyline points="140,820 184,740 228,673 272,615 316,567 360,526 404,491 448,462 492,437 536,416 580,398 624,383 668,370 712,360 756,350 800,343 844,336 888,331 932,326 976,322 1020,319 1064,316 1108,313 1152,311 1196,310 1240,308 1284,307 1328,306 1372,305 1416,304 1460,304" fill="none" stroke="#60a5fa" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="140,830 184,774 228,721 272,671 316,625 360,589 404,564 448,543 492,523 536,500 580,477 624,460 668,450 712,444 756,438 800,428 844,415 888,405 932,401 976,401 1020,402 1064,402 1108,398 1152,394 1196,395 1240,402 1284,410 1328,413 1372,412 1416,409 1460,410" fill="none" stroke="#fbbf24" stroke-width="4" stroke-dasharray="12 8" stroke-linejoin="round"/>
+<path d="M1020 250 V840" stroke="#fb7185" stroke-width="2" stroke-dasharray="4 8"/>
+<text x="1032" y="276" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#fb7185" text-anchor="start" >early stopping</text>
+<text x="800" y="884" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="500" fill="#94a3b8" text-anchor="middle" >Épocas</text>
+<text x="96" y="545" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="500" fill="#94a3b8" text-anchor="middle" transform="rotate(-90 96 545)">Acurácia</text>
+<rect x="1160" y="700" width="280" height="100" rx="10" fill="#0f172a" stroke="#334155"/>
+<path d="M1184 734 h44" stroke="#60a5fa" stroke-width="4"/>
+<text x="1240" y="741" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#e2e8f0" text-anchor="start" >Treino</text>
+<path d="M1184 770 h44" stroke="#fbbf24" stroke-width="4" stroke-dasharray="12 8"/>
+<text x="1240" y="777" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#e2e8f0" text-anchor="start" >Validação</text>
+<text x="1552" y="968" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" fill="#7d8ba1" text-anchor="end">Ilustração higienizada · dados anonimizados</text>
+</svg>

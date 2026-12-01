@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jefferson Mazur de Oliveira — Arquiteto de Soluções Digitais | Power Platform & IA Aplicada</title>
+  <meta name="description" content="Portfólio executivo de Jefferson Mazur de Oliveira: arquitetura de ecossistemas Microsoft, Power Platform, Copilot Studio, curadoria de conhecimento para RAG e agentes corporativos orientados a ROI.">
+  <meta name="theme-color" content="#0b1120">
+  <meta property="og:title" content="Jefferson Mazur de Oliveira — Arquiteto de Soluções Digitais">
+  <meta property="og:description" content="Estudos de caso executivos em Power Platform, Copilot Studio e IA aplicada.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap">
+
+  <!-- Ordem importa: tokens → base → componentes -->
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container">
+      <div class="site-header__row">
+        <a class="brand" href="#/visao-geral" aria-label="Início">
+          <span class="brand__mark" aria-hidden="true" data-bind="initials">JM</span>
+          <span class="brand__text">
+            <span class="brand__name" data-bind="name">Jefferson Mazur de Oliveira</span>
+            <span class="brand__role" data-bind="role">Arquiteto de Soluções Digitais</span>
+          </span>
+        </a>
+        <div class="site-header__actions" id="header-actions"></div>
+      </div>
+      <div class="site-header__nav">
+        <nav class="tabs" id="tabs" role="tablist" aria-label="Seções do portfólio"></nav>
+      </div>
+    </div>
+  </header>
+
+  <div class="container draft-banner" id="draft-banner" hidden></div>
+
+  <main id="main" class="container" tabindex="-1">
+    <!-- Os painéis são gerados por assets/js/render.js a partir de data/projects.js -->
+    <div id="panels"></div>
+    <noscript>
+      <div class="notice" style="margin-top:32px">
+        <div class="notice__body"><strong>JavaScript desativado.</strong> Este portfólio carrega os estudos de caso a partir de <code>data/projects.js</code>. Ative o JavaScript para visualizar o conteúdo.</div>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer" id="site-footer"></footer>
+
+  <!-- Camadas sobrepostas (criadas sob demanda) -->
+  <div id="overlay-root"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 1. Conteúdo (único arquivo que você edita) -->
+  <script src="data/projects.js"></script>
+  <!-- 2. Núcleo e módulos (sem build, sem dependências) -->
+  <script src="assets/js/core.js"></script>
+  <script src="assets/js/store.js"></script>
+  <script src="assets/js/render.js"></script>
+  <script src="assets/js/lightbox.js"></script>
+  <script src="assets/js/admin.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

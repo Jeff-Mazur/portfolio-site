@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Conversa anonimizada com o agente no Teams">
+<defs>
+  <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1e293b"/></pattern>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker>
+  <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#60a5fa"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#0b1120"/>
+<rect width="1600" height="1000" fill="url(#dots)"/>
+<rect x="200" y="60" width="1200" height="860" rx="20" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<rect x="200" y="60" width="1200" height="84" rx="20" fill="#131c31"/><rect x="200" y="124" width="1200" height="20" fill="#131c31"/>
+<rect x="236" y="82" width="40" height="40" rx="10" fill="#14284a" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="256" y="109" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#60a5fa" text-anchor="middle" >IA</text>
+<text x="296" y="100" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#f8fafc" text-anchor="start" >Agente Corporativo</text>
+<text x="296" y="124" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="400" fill="#94a3b8" text-anchor="start" >Assistente analítico-consultivo · Microsoft Teams</text>
+<rect x="236" y="196" width="40" height="40" rx="20" fill="#1a2540"/>
+<text x="256" y="222" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#94a3b8" text-anchor="middle" >U</text>
+<rect x="296" y="186" width="640" height="100" rx="16" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="1.5"/><text x="320" y="230" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0" text-anchor="start" >Qual é o procedimento vigente para [processo X]</text><text x="320" y="262" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0" text-anchor="start" >e quem aprova a etapa final?</text>
+<rect x="236" y="338" width="40" height="40" rx="10" fill="#14284a" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="256" y="364" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#60a5fa" text-anchor="middle" >IA</text>
+<rect x="296" y="328" width="900" height="132" rx="16" fill="#14284a" stroke="#60a5fa" stroke-opacity="0.5" stroke-width="1.5"/><text x="320" y="372" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0" text-anchor="start" >O procedimento vigente tem 4 etapas. A aprovação final</text><text x="320" y="404" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0" text-anchor="start" >é da área [Responsável A], com prazo de [N] dias úteis.</text><text x="320" y="436" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0" text-anchor="start" >1. Abertura  2. Validação  3. Análise  4. Aprovação</text>
+<rect x="296" y="488" width="435" height="36" rx="18" fill="#0f172a" stroke="#2dd4bf" stroke-opacity=".6" stroke-width="1.5"/><text x="513.5" y="512" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#2dd4bf" text-anchor="middle" >Fonte: Procedimento [doc-001] · rev. 3</text>
+<rect x="676" y="488" width="298.5" height="36" rx="18" fill="#0f172a" stroke="#2dd4bf" stroke-opacity=".6" stroke-width="1.5"/><text x="825.25" y="512" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="600" fill="#2dd4bf" text-anchor="middle" >Fonte: Política [pol-014]</text>
+<rect x="236" y="566" width="40" height="40" rx="20" fill="#1a2540"/>
+<text x="256" y="592" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#94a3b8" text-anchor="middle" >U</text>
+<rect x="296" y="556" width="560" height="68" rx="16" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="1.5"/><text x="320" y="600" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="400" fill="#e2e8f0" text-anchor="start" >Gere o resumo de indicadores do mês.</text>
+<rect x="236" y="656" width="40" height="40" rx="10" fill="#14284a" stroke="#60a5fa" stroke-width="1.5"/>
+<text x="256" y="682" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="16" font-weight="700" fill="#60a5fa" text-anchor="middle" >IA</text>
+<rect x="296" y="646" width="900" height="180" rx="16" fill="#14284a" stroke="#60a5fa" stroke-opacity=".5" stroke-width="1.5"/>
+<text x="320" y="690" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="21" font-weight="600" fill="#f8fafc" text-anchor="start" >Resumo de indicadores · [mês/ano]</text>
+<rect x="320" y="712" width="264" height="92" rx="12" fill="#0f172a" stroke="#334155"/><text x="344" y="756" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#f8fafc" text-anchor="start" >[valor]</text><text x="344" y="788" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#94a3b8" text-anchor="start" >Indicador A</text>
+<rect x="604" y="712" width="264" height="92" rx="12" fill="#0f172a" stroke="#334155"/><text x="628" y="756" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#f8fafc" text-anchor="start" >[valor]</text><text x="628" y="788" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#94a3b8" text-anchor="start" >Indicador B</text>
+<rect x="888" y="712" width="264" height="92" rx="12" fill="#0f172a" stroke="#334155"/><text x="912" y="756" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="28" font-weight="700" fill="#f8fafc" text-anchor="start" >[valor]</text><text x="912" y="788" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="17" font-weight="400" fill="#94a3b8" text-anchor="start" >Indicador C</text>
+<rect x="236" y="856" width="1128" height="44" rx="22" fill="#0b1120" stroke="#334155"/>
+<text x="264" y="885" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="400" fill="#7d8ba1" text-anchor="start" >Digite uma mensagem…</text>
+<text x="1552" y="968" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" fill="#7d8ba1" text-anchor="end">Ilustração higienizada · dados anonimizados</text>
+</svg>

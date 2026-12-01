@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Painel de métricas da Power Platform">
+<defs>
+  <pattern id="dots" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#1e293b"/></pattern>
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#64748b"/></marker>
+  <marker id="arrA" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#60a5fa"/></marker>
+</defs>
+<rect width="1600" height="1000" fill="#0b1120"/>
+<rect width="1600" height="1000" fill="url(#dots)"/>
+<text x="64" y="92" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="600" fill="#60a5fa" text-anchor="start" letter-spacing="3">PAINEL DE USO</text><text x="64" y="140" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="40" font-weight="700" fill="#f8fafc" text-anchor="start" >Power Apps &amp; Power Automate</text>
+<rect x="64" y="190" width="472" height="170" rx="14" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="2"/><text x="96" y="276" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc" text-anchor="start" >24+</text><text x="96" y="322" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#94a3b8" text-anchor="start" >Apps ativos</text><rect x="96" y="222" width="40" height="6" rx="3" fill="#60a5fa"/>
+<rect x="564" y="190" width="472" height="170" rx="14" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="2"/><text x="596" y="276" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc" text-anchor="start" >166</text><text x="596" y="322" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#94a3b8" text-anchor="start" >Fluxos governados</text><rect x="596" y="222" width="40" height="6" rx="3" fill="#2dd4bf"/>
+<rect x="1064" y="190" width="472" height="170" rx="14" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="2"/><text x="1096" y="276" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="64" font-weight="700" fill="#f8fafc" text-anchor="start" >48.4k+</text><text x="1096" y="322" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="400" fill="#94a3b8" text-anchor="start" >Execuções com sucesso</text><rect x="1096" y="222" width="40" height="6" rx="3" fill="#2dd4bf"/>
+<rect x="64" y="400" width="972" height="500" rx="14" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="2"/>
+<text x="96" y="450" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#f8fafc" text-anchor="start" >Execuções com sucesso por mês (escala relativa)</text>
+<rect x="110" y="725.6" width="48" height="134.4" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="186" y="684" width="48" height="176" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="262" y="664.8" width="48" height="195.20000000000002" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="338" y="674.4" width="48" height="185.60000000000002" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="414" y="629.6" width="48" height="230.4" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="490" y="604" width="48" height="256" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="566" y="613.6" width="48" height="246.4" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="642" y="578.4" width="48" height="281.6" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="718" y="562.4" width="48" height="297.6" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="794" y="549.5999999999999" width="48" height="310.40000000000003" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="870" y="527.2" width="48" height="332.8" rx="6" fill="#0f3034" stroke="#2dd4bf" stroke-opacity=".5"/>
+<rect x="946" y="501.59999999999997" width="48" height="358.40000000000003" rx="6" fill="#2dd4bf" stroke="#2dd4bf" stroke-opacity=".5"/>
+<path d="M96 862 H1004" stroke="#334155" stroke-width="2"/>
+<rect x="1064" y="400" width="472" height="500" rx="14" fill="#131c31" stroke="#334155" stroke-opacity="1" stroke-width="2"/>
+<text x="1096" y="450" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="22" font-weight="600" fill="#f8fafc" text-anchor="start" >Governança técnica</text>
+<circle cx="1110" cy="508" r="12" fill="#0f3034" stroke="#2dd4bf" stroke-width="2"/><path d="M1104 508 l4 4 8 -8" stroke="#2dd4bf" stroke-width="2.5" fill="none"/><text x="1136" y="515" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" text-anchor="start" >Catálogo com responsável e criticidade</text>
+<circle cx="1110" cy="570" r="12" fill="#0f3034" stroke="#2dd4bf" stroke-width="2"/><path d="M1104 570 l4 4 8 -8" stroke="#2dd4bf" stroke-width="2.5" fill="none"/><text x="1136" y="577" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" text-anchor="start" >Padrões de nomenclatura</text>
+<circle cx="1110" cy="632" r="12" fill="#0f3034" stroke="#2dd4bf" stroke-width="2"/><path d="M1104 632 l4 4 8 -8" stroke="#2dd4bf" stroke-width="2.5" fill="none"/><text x="1136" y="639" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" text-anchor="start" >ADRs para decisões estruturais</text>
+<circle cx="1110" cy="694" r="12" fill="#0f3034" stroke="#2dd4bf" stroke-width="2"/><path d="M1104 694 l4 4 8 -8" stroke="#2dd4bf" stroke-width="2.5" fill="none"/><text x="1136" y="701" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" text-anchor="start" >Checklist antes de produção</text>
+<circle cx="1110" cy="756" r="12" fill="#0f3034" stroke="#2dd4bf" stroke-width="2"/><path d="M1104 756 l4 4 8 -8" stroke="#2dd4bf" stroke-width="2.5" fill="none"/><text x="1136" y="763" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" text-anchor="start" >Políticas DLP por ambiente</text>
+<circle cx="1110" cy="818" r="12" fill="#0f3034" stroke="#2dd4bf" stroke-width="2"/><path d="M1104 818 l4 4 8 -8" stroke="#2dd4bf" stroke-width="2.5" fill="none"/><text x="1136" y="825" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="20" font-weight="400" fill="#e2e8f0" text-anchor="start" >Monitoramento de falhas</text>
+<text x="1552" y="968" font-family="'Segoe UI', Inter, Arial, sans-serif" font-size="18" fill="#7d8ba1" text-anchor="end">Ilustração higienizada · dados anonimizados</text>
+</svg>
